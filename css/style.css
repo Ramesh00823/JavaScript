@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: #f4f4f4;
+  color: #000;
+}
+
+.dark-mode {
+  background-color: #121212;
+  color: #fff;
+}
+
+.product-card, form {
+  background-color: #fff;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 8px;
+  max-width: 400px;
+}
+
+.dark-mode .product-card,
+.dark-mode form {
+  background-color: #1e1e1e;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin: 10px 0;
+}
+
+input.error {
+  border: 2px solid red;
+}
+
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.password-field {
+  display: flex;
+  gap: 10px;
+}
+
+.error-text {
+  color: red;
+  font-size: 14px;
+}
+
+.success-text {
+  color: green;
+  font-size: 14px;
+}
+
+.product-image {
+  width: 60%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}

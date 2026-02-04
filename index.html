@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Web Development Lab Assignment</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<button id="themeToggle">Toggle Dark / Light Mode</button>
+
+<!-- PRODUCT CARD -->
+<div class="product-card">
+
+  <!-- PRODUCT IMAGE -->
+  <img src="images/pickup.jpg"
+       alt="Fresh Pickup"
+       class="product-image"
+       onerror="this.style.display='none'; document.getElementById('imgError').style.display='block';">
+
+  <p id="imgError" class="error-text" style="display:none;">
+    clear pictures
+  </p>
+
+  <h2>Fresh Pickup</h2>
+  <p>High Performance with better condition.</p>
+  <h3>$9990</h3>
+
+  <button id="addToCart">Add to Cart</button>
+  <p id="cartMessage" class="success-text"></p>
+
+</div>
+
+
+<!-- USER REGISTRATION FORM -->
+<div id="formContainer" style="display:none;">
+  <form id="registerForm" novalidate>
+    <h2>User Registration</h2>
+
+    <input type="text" id="name" placeholder="Full Name">
+    <small id="nameError" class="error-text"></small>
+
+    <input type="email" id="email" placeholder="Email Address">
+    <small id="emailError" class="error-text"></small>
+
+    <div class="password-field">
+      <input type="password" id="password" placeholder="Password">
+      <button type="button" onclick="togglePassword('password')">Show</button>
+    </div>
+    <small id="passwordError" class="error-text"></small>
+
+    <div class="password-field">
+      <input type="password" id="confirmPassword" placeholder="Confirm Password">
+      <button type="button" onclick="togglePassword('confirmPassword')">Show</button>
+    </div>
+    <small id="confirmError" class="error-text"></small>
+
+    <button type="submit">Register</button>
+    <p id="formSuccess" class="success-text"></p>
+  </form>
+</div>
+
+
+<script src="js/script.js"></script>
+</body>
+</html>
